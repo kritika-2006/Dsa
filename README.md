@@ -25,6 +25,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/kritika-2006/Dsa/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kritika-2006/Dsa/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/kritika-2006/Dsa/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/kritika-2006/Dsa/tree/main/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kritika-2006/Dsa/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kritika-2006/Dsa/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/kritika-2006/Dsa/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -247,6 +248,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/kritika-2006/Dsa/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kritika-2006/Dsa/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1872-stone-game-viii](https://github.com/kritika-2006/Dsa/tree/main/1872-stone-game-viii/) | Hard |
+| [2256-minimum-average-difference](https://github.com/kritika-2006/Dsa/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/kritika-2006/Dsa/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/kritika-2006/Dsa/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/kritika-2006/Dsa/tree/main/3904-smallest-stable-index-ii/) | Medium |
